@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou a Julia Frey! 👋
 
-<!--
-**juliagfrey1101/juliagfrey1101** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **17 anos | Aprendiz de Desenvolvedor | Estudando PHP & MySQL**
 
-Here are some ideas to get you started:
+Tenho 17 anos e sou uma estudante de programação com foco em desenvolvimento Back-end. Atualmente, dedico-me ao domínio de PHP e MySQL para a construção de sistemas funcionais e dinâmicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias que estou estudando:
+- **Linguagens:** PHP, SQL, HTML5 e CSS3.
+- **Ferramentas:** MySQL WOrkBench 8.0, GitHub e VS Code.
+- **Ambiente:** XAMPP / Apache.
+
+### 📂 No meu GitHub você vai encontrar:
+- Projetos de estudo com foco em CRUD.
+- Manipulação de dados com MySQL.
+- Desafios de lógica de programação.
+
+📫 **Como me encontrar:** www.linkedin.com/in/juliagonzalezfrey28082023
