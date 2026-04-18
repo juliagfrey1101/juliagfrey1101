@@ -5,7 +5,7 @@
 Tenho 17 anos e sou uma estudante de programação com foco em desenvolvimento Back-end. Atualmente, dedico-me ao domínio de PHP e MySQL para a construção de sistemas funcionais e dinâmicos.
 
 ### 🛠️ Tecnologias que estou estudando:
-- **Linguagens:** PHP, SQL, HTML5 e CSS3.
+- **Linguagens:** PHP, SQL, Ionic Framework.
 - **Ferramentas:** MySQL WOrkBench 8.0, GitHub e VS Code.
 - **Ambiente:** XAMPP / Apache.
 
